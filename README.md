@@ -1,6 +1,4 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Sabrian+Zuhair;Aspiring+Data+Analyst;Dashboards+%E2%80%A2+Data+Mining+%E2%80%A2+ML" alt="Hi, I'm Sabrian Zuhair" />
-</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Sabrian%20Zuhair&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Data%20Analyst%20%E2%80%A2%20Dashboards%20%E2%80%A2%20Data%20Mining%20%E2%80%A2%20ML&descSize=18&descAlignY=58" alt="Hi, I'm Sabrian Zuhair" />
 
 <p align="center"><b>Computer Science (Database Technology) @ BINUS University · Jakarta, Indonesia</b></p>
 
