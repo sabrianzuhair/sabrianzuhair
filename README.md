@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=220&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Sabrian%20Zuhair&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Data%20Analyst%20%E2%80%A2%20Dashboards%20%E2%80%A2%20Data%20Mining%20%E2%80%A2%20ML&descSize=18&descAlignY=58" alt="Hi, I'm Sabrian Zuhair" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2F81F7&height=220&section=header&text=Hi%2C%20I'm%20Sabrian%20Zuhair&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Data%20Analyst%20%E2%80%A2%20Dashboards%20%E2%80%A2%20Data%20Mining%20%E2%80%A2%20ML&descSize=18&descAlignY=58" alt="Hi, I'm Sabrian Zuhair" />
 
 <p align="center"><b>Computer Science (Database Technology) @ BINUS University · Jakarta, Indonesia</b></p>
 
@@ -13,7 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=sabrianzuhair&label=Profile%20views&color=2F81F7&style=flat" alt="Profile views" />
 </p>
 
-## 🧑‍💻 About me
+## About me
 
 - I turn raw data into insight: EDA with Python & pandas, dashboards in Power BI, and SQL on MySQL
 - I build end-to-end pipelines: ETL with Pentaho PDI, Big Data with Hadoop, Spark & Hive
@@ -21,11 +21,11 @@
 - Looking for a **Data Analytics** or **Business Analytics** internship (12-month, full-time)
 - Projects: see the pinned repos below or my [portfolio](https://sabrianzuhair.vercel.app/)
 
-## 📄 Resume
+## Resume
 
 [Download my CV (PDF)](https://drive.google.com/file/d/1RQWC3VPt4B0B635Mh9h04N4byJxkVXZV/view?usp=sharing): projects, experience and skills in one page.
 
-## 🛠️ Tech stack
+## Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,mysql,html,css,js,cpp,laravel,bootstrap,figma,git,github,vercel,cloudflare&perline=13" alt="Tech stack" />
@@ -41,7 +41,7 @@
   <img src="https://img.shields.io/badge/Pentaho_PDI-005C9C?style=flat" alt="Pentaho PDI" />
 </p>
 
-## 📌 Featured projects
+## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -50,7 +50,7 @@
 | [Air Quality Prediction Using ML](https://github.com/sabrianzuhair/Air-Quality-Prediction-Using-Machine-Learning) | Predicting air quality with machine learning models | Python |
 | [Linear vs Non-Linear on Truck Cycling Data](https://github.com/sabrianzuhair/LINEAR-VS-NON-LINEAR-ON-TRUCK-CYCLING-DATA) | Comparing regression models for mining truck cycle time | Python |
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sabrianzuhair&theme=github_dark" alt="GitHub stats" />
